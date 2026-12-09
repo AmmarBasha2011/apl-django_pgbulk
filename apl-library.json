@@ -1,20 +1,20 @@
 {
-  "name": "django_pgbulk",
-  "package": "django-pgbulk",
-  "version": "1.0.0",
-  "title": "مكتبة django_pgbulk — مكتبة pgbulk للغة APL للغة APL",
-  "description": "مكتبة pgbulk للغة APL. كلمات عربية للغة APL تلف حزمة pgbulk.",
-  "entry": "django_pgbulk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-pgbulk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_pgbulk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_pgbulk"
+ "name": "django_pgbulk",
+ "package": "django-pgbulk",
+ "version": "1.0.0",
+ "title": "مكتبة django_pgbulk للغة APL",
+ "description": "مكتبة pgbulk للغة APL. كلمات عربية للغة APL تلف حزمة pgbulk.",
+ "entry": "django_pgbulk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-pgbulk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_pgbulk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_pgbulk"
 }
