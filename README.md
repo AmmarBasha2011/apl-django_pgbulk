@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة django_pgbulk للغة APL
 
 مكتبة pgbulk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pgbulk`.
